@@ -7,6 +7,7 @@ import Sermons from './pages/Sermons';
 import Events from './pages/Events';
 import Give from './pages/Give';
 import Contact from './pages/Contact';
+import AdminApp from './admin/AdminApp';
 import { PageHero, useDocumentTitle } from './components/ui';
 
 function NotFound() {
@@ -26,6 +27,7 @@ function NotFound() {
 export default function App() {
   return (
     <Routes>
+      <Route path="admin/*" element={<AdminApp />} />
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />

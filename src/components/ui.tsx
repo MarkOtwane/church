@@ -10,9 +10,10 @@ import {
   Globe,
   type LucideIcon,
 } from 'lucide-react';
-import type { Ministry } from '../data/site';
+import type { ChurchEvent, IconName } from '../data/types';
+import { useContent } from '../context/ContentContext';
 
-export const ministryIcons: Record<Ministry['icon'], LucideIcon> = {
+export const ministryIcons: Record<IconName, LucideIcon> = {
   baby: Baby,
   zap: Zap,
   shield: Shield,
@@ -189,9 +190,10 @@ export function PageHero({
   title: string;
   text?: string;
 }) {
+  const { images } = useContent();
   return (
     <section className="relative overflow-hidden bg-navy-950 pb-20 pt-36 sm:pt-44">
-      <ImageSlot alt="" className="absolute inset-0 opacity-60" variant={2} />
+      <ImageSlot src={images.banner || undefined} alt="" className="absolute inset-0 opacity-60" variant={2} />
       <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/50 to-navy-950/70" />
       <div className="container-x relative">
         <span className="eyebrow eyebrow-light">{eyebrow}</span>
@@ -200,6 +202,34 @@ export function PageHero({
       </div>
     </section>
   );
+}
+
+/** Renders *word* as gold italic, so editors can style headlines without HTML. */
+export function Emph({ text, className = '' }: { text: string; className?: string }) {
+  const parts = text.split(/\*([^*]+)\*/g);
+  return (
+    <>
+      {parts.map((p, i) =>
+        i % 2 ? (
+          <em key={i} className={className}>
+            {p}
+          </em>
+        ) : (
+          p
+        ),
+      )}
+    </>
+  );
+}
+
+/** Dated events first (soonest first), then "to be announced" ones. */
+export function sortEvents(list: ChurchEvent[]) {
+  return [...list].sort((a, b) => {
+    if (!a.date && !b.date) return 0;
+    if (!a.date) return 1;
+    if (!b.date) return -1;
+    return a.date.localeCompare(b.date);
+  });
 }
 
 export function formatDate(iso: string) {

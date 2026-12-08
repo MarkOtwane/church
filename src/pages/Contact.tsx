@@ -1,17 +1,35 @@
 import { useState, type FormEvent } from 'react';
 import { MapPin, Phone, Mail, MessageCircle, Send } from 'lucide-react';
 import { Facebook, Instagram, Youtube } from '../components/SocialIcons';
-import { church, services } from '../data/site';
+import { useContent } from '../context/ContentContext';
 import { PageHero, Reveal, useDocumentTitle } from '../components/ui';
 
 export default function Contact() {
   useDocumentTitle('Contact Us');
+  const { church, services } = useContent();
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
 
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // TODO: connect to a form service (e.g. Formspree) or your own backend.
-    setSent(true);
+    const data = Object.fromEntries(new FormData(e.currentTarget)) as Record<string, string>;
+    setSending(true);
+    setError('');
+    try {
+      const r = await fetch('/api/messages', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      const j = (await r.json().catch(() => ({}))) as { error?: string };
+      if (!r.ok) throw new Error(j.error || 'Could not send your message.');
+      setSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not send your message. Please contact us by phone instead.');
+    } finally {
+      setSending(false);
+    }
   }
 
   const field =
@@ -82,7 +100,7 @@ export default function Contact() {
                 { icon: Youtube, href: church.social.youtube, label: 'YouTube' },
                 { icon: Instagram, href: church.social.instagram, label: 'Instagram' },
                 { icon: MessageCircle, href: church.social.whatsapp, label: 'WhatsApp' },
-              ].map(({ icon: Icon, href, label }) => (
+              ].filter((s) => s.href).map(({ icon: Icon, href, label }) => (
                 <a
                   key={label}
                   href={href}
@@ -141,8 +159,14 @@ export default function Contact() {
                     Message
                     <textarea required name="message" rows={5} className={`${field} mt-2`} />
                   </label>
-                  <button type="submit" className="btn btn-navy sm:col-span-2">
-                    Send message <Send size={16} />
+                  <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+                  {error && (
+                    <p role="alert" className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700 sm:col-span-2">
+                      {error}
+                    </p>
+                  )}
+                  <button type="submit" disabled={sending} className="btn btn-navy disabled:opacity-60 sm:col-span-2">
+                    {sending ? 'Sending…' : 'Send message'} <Send size={16} />
                   </button>
                 </div>
               )}

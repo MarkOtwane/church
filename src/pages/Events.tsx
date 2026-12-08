@@ -1,9 +1,11 @@
-import { events } from '../data/site';
-import { PageHero, Reveal, useDocumentTitle } from '../components/ui';
+import { useContent } from '../context/ContentContext';
+import { PageHero, Reveal, sortEvents, useDocumentTitle } from '../components/ui';
 import { EventRow } from '../components/Cards';
 
 export default function Events() {
   useDocumentTitle('Events');
+  const { events } = useContent();
+  const list = sortEvents(events);
   return (
     <>
       <PageHero
@@ -13,14 +15,12 @@ export default function Events() {
       />
       <section className="py-20 sm:py-28">
         <div className="container-x space-y-5">
-          {events.map((e, i) => (
+          {list.length === 0 && <p className="text-center text-navy-900/60">No events are listed right now. Please check back soon.</p>}
+          {list.map((e, i) => (
             <Reveal key={e.id} delay={i * 60}>
               <EventRow e={e} />
             </Reveal>
           ))}
-          <p className="pt-6 text-center text-sm text-navy-900/55">
-            Dates and times are placeholders and will be updated as events are confirmed.
-          </p>
         </div>
       </section>
     </>

@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { ministries } from '../data/site';
+import { useContent } from '../context/ContentContext';
 import { ImageSlot, PageHero, Reveal, ministryIcons, useDocumentTitle } from '../components/ui';
 
 export default function Ministries() {
   useDocumentTitle('Ministries');
+  const { ministries } = useContent();
   return (
     <>
       <PageHero
@@ -18,13 +19,13 @@ export default function Ministries() {
             const Icon = ministryIcons[m.icon];
             const flip = i % 2 === 1;
             return (
-              <Reveal key={m.slug}>
+              <Reveal key={m.id}>
                 <article
-                  id={m.slug}
+                  id={m.id}
                   className="grid scroll-mt-28 items-center gap-10 lg:grid-cols-2 lg:gap-16"
                 >
                   <ImageSlot
-                    src={m.image}
+                    src={m.image || undefined}
                     alt={m.name}
                     variant={i}
                     label="Ministry photo"

@@ -8,10 +8,15 @@ import {
   Phone,
   Mail,
 } from 'lucide-react';
-import { church, navLinks } from '../data/site';
+import { navLinks } from '../data/site';
+import { useContent } from '../context/ContentContext';
 import { Facebook, Instagram, Youtube } from './SocialIcons';
 
 function Logo({ light = true }: { light?: boolean }) {
+  const { church } = useContent();
+  const words = church.name.trim().split(/\s+/);
+  const main = words.length > 1 ? words.slice(0, -1).join(' ') : church.name;
+  const sub = words.length > 1 ? words[words.length - 1] : '';
   return (
     <Link to="/" className="flex items-center gap-3" aria-label={`${church.name} home`}>
       <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold-500 shadow-glow">
@@ -23,10 +28,10 @@ function Logo({ light = true }: { light?: boolean }) {
         <span
           className={`block font-display text-xl font-bold ${light ? 'text-white' : 'text-navy-900'}`}
         >
-          Deliverance Church
+          {main}
         </span>
         <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.35em] text-gold-400">
-          Ndagani
+          {sub}
         </span>
       </span>
     </Link>
@@ -125,6 +130,7 @@ function Navbar() {
 }
 
 function Footer() {
+  const { church } = useContent();
   const socials = [
     { icon: Facebook, href: church.social.facebook, label: 'Facebook' },
     { icon: Youtube, href: church.social.youtube, label: 'YouTube' },
@@ -137,11 +143,10 @@ function Footer() {
         <div>
           <Logo />
           <p className="mt-6 max-w-sm text-sm leading-relaxed">
-            A Christ-centered family in Ndagani, Chuka, committed to worship, the Word, prayer,
-            fellowship and transforming our community with the gospel.
+            {church.description}
           </p>
           <div className="mt-6 flex gap-3">
-            {socials.map(({ icon: Icon, href, label }) => (
+            {socials.filter((s) => s.href).map(({ icon: Icon, href, label }) => (
               <a
                 key={label}
                 href={href}
@@ -190,7 +195,9 @@ function Footer() {
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col gap-2 py-6 text-xs sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} {church.name}. All rights reserved.</p>
-          <p className="text-white/50">Built to glorify God.</p>
+          <Link to="/admin" className="text-white/40 transition hover:text-gold-300">
+            Admin
+          </Link>
         </div>
       </div>
     </footer>

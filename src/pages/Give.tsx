@@ -1,5 +1,5 @@
 import { Landmark, Smartphone, HandHeart, ShieldCheck } from 'lucide-react';
-import { giving, verse } from '../data/site';
+import { useContent } from '../context/ContentContext';
 import { PageHero, Reveal, SectionHeading, useDocumentTitle } from '../components/ui';
 
 function Row({ label, value }: { label: string; value: string }) {
@@ -13,6 +13,7 @@ function Row({ label, value }: { label: string; value: string }) {
 
 export default function Give() {
   useDocumentTitle('Give');
+  const { giving } = useContent();
   return (
     <>
       <PageHero
@@ -84,7 +85,6 @@ export default function Give() {
           <p className="mt-6 text-sm font-bold uppercase tracking-[0.3em] text-gold-300">
             2 Corinthians 9:7
           </p>
-          <span className="sr-only">{verse.ref}</span>
         </div>
       </section>
     </>
