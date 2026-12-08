@@ -51,6 +51,16 @@ export function ContentProvider({ children }: { children: ReactNode }) {
     [content, loaded, online, refresh],
   );
 
+  if (!loaded) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-navy-900 text-white">
+        <div className="flex flex-col items-center gap-4">
+          <div className="h-10 w-10 animate-spin rounded-full border-2 border-gold-400 border-t-transparent" />
+          <p className="font-display text-xl tracking-wide">Deliverance Church Ndagani</p>
+        </div>
+      </div>
+    );
+  }
   return <ContentContext.Provider value={value}>{children}</ContentContext.Provider>;
 }
 
