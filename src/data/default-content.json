@@ -1,10 +1,10 @@
 {
   "church": {
-    "name": "Deliverance Church Ndagani",
-    "tagline": "Delivered to Worship. Called to Transform.",
-    "description": "A Christ-centered family in Ndagani, Chuka, committed to worship, the Word, prayer, fellowship and transforming our community with the gospel.",
-    "location": "Ndagani, Chuka, Tharaka Nithi County, Kenya",
-    "address": "Ndagani, Chuka, Tharaka Nithi County, Kenya",
+    "name": "Zions Ministry",
+    "tagline": "Called to Worship. Sent to Transform.",
+    "description": "A Christ-centered family committed to worship, the Word, prayer, fellowship and transforming our community with the gospel.",
+    "location": "[City, State/County, Country]",
+    "address": "[Street address]",
     "phone": "[Church phone number]",
     "email": "[Church email address]",
     "mapEmbedUrl": "",
@@ -12,9 +12,9 @@
   },
   "home": {
     "heroTitle": "You are *welcome* here. Come as you are.",
-    "heroText": "A family of believers in Ndagani, Chuka, worshipping Jesus, standing on the Word and discovering the freedom that Christ gives.",
+    "heroText": "A family of believers worshipping Jesus, standing on the Word and discovering the freedom that Christ gives.",
     "welcomeTitle": "A church where lives are *set free*",
-    "welcomeText": "Deliverance Church Ndagani is a Bible-believing, Spirit-led community. Whether you are exploring faith for the first time or looking for a church family, there is a place for you here.",
+    "welcomeText": "Zions Ministry is a Bible-believing, Spirit-led community. Whether you are exploring faith for the first time or looking for a church family, there is a place for you here.",
     "servicesTitle": "Gather with us this week",
     "servicesText": "Service days and times will appear here. Please check back soon or contact us to confirm.",
     "scriptureNote": "Freedom is not a feeling — it is a Person. Whatever you are carrying today, Jesus invites you to lay it down.",
@@ -23,9 +23,9 @@
   },
   "images": { "hero": "", "welcome": "", "about": "", "scripture": "", "banner": "" },
   "about": {
-    "who1": "We are a Christ-centered congregation in Ndagani, Chuka, in Tharaka Nithi County. We gather to worship, learn God's Word, pray and serve — and we invite everyone to experience the freedom found in Jesus.",
+    "who1": "We are a Christ-centered congregation. We gather to worship, learn God's Word, pray and serve — and we invite everyone to experience the freedom found in Jesus.",
     "who2": "We are passionate about fellowship, evangelism and discipleship, and about seeing our community transformed by the gospel.",
-    "story": "[Add the story of how Deliverance Church Ndagani began — the founding, key milestones and what God has done through the years.]",
+    "story": "[Add the story of how Zions Ministry began — the founding, key milestones and what God has done through the years.]",
     "vision": "To see people delivered, discipled and sent out to transform their world for Christ.",
     "mission": "To worship God, teach His Word, and share His love with our community."
   },
@@ -56,7 +56,7 @@
     { "id": "e2", "title": "Prayer & Fasting Gathering", "category": "Prayer", "date": "", "time": "[Time]", "description": "Come together to seek God for our church, families and nation.", "image": "" },
     { "id": "e3", "title": "Youth Gathering", "category": "Youth", "date": "", "time": "[Time]", "description": "An energising time of worship, teaching and community for young people.", "image": "" },
     { "id": "e4", "title": "Special Thanksgiving Service", "category": "Special Service", "date": "", "time": "[Time]", "description": "A service of gratitude for what God has done among us.", "image": "" },
-    { "id": "e5", "title": "Community Outreach Day", "category": "Outreach", "date": "", "time": "[Time]", "description": "Serving our neighbours in Ndagani and Chuka with the love of Christ.", "image": "" }
+    { "id": "e5", "title": "Community Outreach Day", "category": "Outreach", "date": "", "time": "[Time]", "description": "Serving our neighbours with the love of Christ.", "image": "" }
   ],
   "values": [
     { "id": "v1", "title": "The Word of God", "text": "We build our lives on the Scriptures as the final authority for faith and living." },
@@ -64,7 +64,7 @@
     { "id": "v3", "title": "Fellowship", "text": "We are a family — we love, serve and carry one another." },
     { "id": "v4", "title": "Evangelism", "text": "We share the good news of Jesus with courage and compassion." },
     { "id": "v5", "title": "Discipleship", "text": "We help every believer grow into spiritual maturity." },
-    { "id": "v6", "title": "Community Transformation", "text": "We seek the good of Ndagani, Chuka and the surrounding region." }
+    { "id": "v6", "title": "Community Transformation", "text": "We seek the good of our community and the surrounding region." }
   ],
   "leaders": [
     { "id": "l1", "name": "[Senior Pastor name]", "role": "Senior Pastor", "bio": "[Short biography to be added.]", "image": "" },
