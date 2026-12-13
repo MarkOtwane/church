@@ -1,4 +1,4 @@
-# Deliverance Church Ndagani — Website + Admin Dashboard
+# Zions Ministry — Website + Admin Dashboard
 
 React + TypeScript + Tailwind (website) and a small Node/Express server (admin dashboard, content storage,
 photo uploads, contact messages).

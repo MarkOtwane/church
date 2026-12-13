@@ -56,7 +56,7 @@ export function ContentProvider({ children }: { children: ReactNode }) {
       <div className="min-h-screen flex items-center justify-center bg-navy-900 text-white">
         <div className="flex flex-col items-center gap-4">
           <div className="h-10 w-10 animate-spin rounded-full border-2 border-gold-400 border-t-transparent" />
-          <p className="font-display text-xl tracking-wide">Deliverance Church Ndagani</p>
+          <p className="font-display text-xl tracking-wide">Zions Ministry</p>
         </div>
       </div>
     );
