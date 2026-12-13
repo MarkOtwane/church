@@ -41,7 +41,7 @@
     { "id": "women", "name": "Women's Ministry", "icon": "heart", "blurb": "Women strengthened in faith, fellowship and purpose.", "detail": "A community of prayer, encouragement and service where women grow together in Christ.", "image": "" },
     { "id": "worship", "name": "Worship & Praise", "icon": "music", "blurb": "Lifting up the name of Jesus in spirit and in truth.", "detail": "Choir, instrumentalists and praise teams leading the congregation into the presence of God.", "image": "" },
     { "id": "prayer", "name": "Prayer Ministry", "icon": "flame", "blurb": "A house of prayer for every need and every nation.", "detail": "Intercession, prayer meetings and care for those who need someone to stand with them.", "image": "" },
-    { "id": "evangelism", "name": "Evangelism & Outreach", "icon": "globe", "blurb": "Taking the gospel and the love of Christ to our community.", "detail": "Outreaches, visitation and community service that bring hope to Chuka and beyond.", "image": "" }
+    { "id": "evangelism", "name": "Evangelism & Outreach", "icon": "globe", "blurb": "Taking the gospel and the love of Christ to our community.", "detail": "Outreaches, visitation and community service that bring hope to our region and beyond.", "image": "" }
   ],
   "sermons": [
     { "id": "s1", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-30", "series": "Faith", "youtubeId": "", "watchUrl": "", "image": "" },
