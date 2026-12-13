@@ -1,5 +1,5 @@
 /**
- * Deliverance Church Ndagani — backend
+ * Zions Ministry — backend
  * Small Express server that:
  *   - stores the website content (JSON file) and serves it to the public site
  *   - lets the signed-in admin edit every section, upload images and read contact messages
