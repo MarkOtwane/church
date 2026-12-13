@@ -34,7 +34,7 @@ export default function Sermons() {
       <PageHero
         eyebrow="Sermons"
         title="Messages that build faith"
-        text="Watch or listen to recent teachings from Deliverance Church Ndagani."
+        text="Watch or listen to recent teachings from Zions Ministry."
       />
 
       {featured && (
