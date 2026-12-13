@@ -47,9 +47,9 @@
     { "id": "s1", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-30", "series": "Faith", "youtubeId": "", "watchUrl": "", "image": "" },
     { "id": "s2", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-23", "series": "Prayer", "youtubeId": "", "watchUrl": "", "image": "" },
     { "id": "s3", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-16", "series": "Faith", "youtubeId": "", "watchUrl": "", "image": "" },
-    { "id": "s4", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-09", "series": "Deliverance", "youtubeId": "", "watchUrl": "", "image": "" },
+    { "id": "s4", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-09", "series": "Freedom", "youtubeId": "", "watchUrl": "", "image": "" },
     { "id": "s5", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-11-02", "series": "Worship", "youtubeId": "", "watchUrl": "", "image": "" },
-    { "id": "s6", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-10-26", "series": "Deliverance", "youtubeId": "", "watchUrl": "", "image": "" }
+    { "id": "s6", "title": "[Sermon title]", "speaker": "[Preacher name]", "date": "2026-10-26", "series": "Hope", "youtubeId": "", "watchUrl": "", "image": "" }
   ],
   "events": [
     { "id": "e1", "title": "Annual Church Conference", "category": "Conference", "date": "", "time": "[Time]", "description": "Days of worship, the Word and fellowship. Details and dates to be announced.", "image": "" },
