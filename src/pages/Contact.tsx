@@ -180,7 +180,7 @@ export default function Contact() {
           <div className="overflow-hidden rounded-[2rem] shadow-soft">
             {church.mapEmbedUrl ? (
               <iframe
-                title="Map to Deliverance Church Ndagani"
+                title="Map to Zions Ministry"
                 src={church.mapEmbedUrl}
                 loading="lazy"
                 className="h-[26rem] w-full border-0"
