@@ -260,6 +260,6 @@ export function ButtonLink({
 
 export function useDocumentTitle(title: string) {
   useEffect(() => {
-    document.title = title ? `${title} | Deliverance Church Ndagani` : 'Deliverance Church Ndagani';
+    document.title = title ? `${title} | Zions Ministry` : 'Zions Ministry';
   }, [title]);
 }
