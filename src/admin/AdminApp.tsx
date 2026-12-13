@@ -81,7 +81,7 @@ function Login() {
           </svg>
         </span>
         <h1 className="mt-5 text-4xl">Admin sign in</h1>
-        <p className="mt-2 text-sm text-navy-900/60">Deliverance Church Ndagani website</p>
+        <p className="mt-2 text-sm text-navy-900/60">Zions Ministry website</p>
         <label className="mt-7 block text-sm font-semibold">
           Username
           <input
