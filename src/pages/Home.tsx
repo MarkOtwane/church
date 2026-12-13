@@ -71,7 +71,7 @@ export default function Home() {
             />
             <div className="absolute -bottom-6 -right-2 max-w-[15rem] rounded-2xl bg-gold-500 p-6 text-navy-950 shadow-soft sm:-right-8">
               <p className="font-display text-4xl leading-none">One Family</p>
-              <p className="mt-2 text-sm font-semibold">United in Christ, serving Chuka.</p>
+              <p className="mt-2 text-sm font-semibold">United in Christ, serving our community.</p>
             </div>
           </Reveal>
           <Reveal delay={120}>
